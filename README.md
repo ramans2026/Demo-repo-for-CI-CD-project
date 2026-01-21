@@ -1,2 +1,2 @@
-#Demo
-Repository to showcase CI-CD projects
+# Demo
+Repository to showcase CI-CD projects!
